@@ -1,9 +1,60 @@
 /*****************************************************************
-Description: Style2
+Description: Style2 - Grid
 Author: Miguel Angel Ramirez
 
 *****************************************************************/
 
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap");
+
 body {
   background-color: white;
+  border: 5px solid black;
+  margin: 1em;
+  padding: 1em;
+}
+#css-zen-garden {
+}
+
+.page-wrapper {
+  border: 5px solid black;
+  padding: 1em;
+  background-color: purple;
+  display: grid;
+  grid-template-columns: [body-start column1-start] 1fr [column1-end column2-start] 1fr [column2-end column-3-start] 1fr [column-3-end body-end];
+  grid-template-rows: [row1-start] 1fr [row2-start] 1fr [row3-start] 1fr [row4-start] 1fr [rows-end];
+  grid-gap: 10px;
+
+  & .intro {
+    grid-row: row1-start/rows-end;
+    grid-column: body-start/column1-end;
+  }
+  & .main-supporting {
+    grid-row: row1-start/rows-end;
+    grid-column: column2-start/column2-end;
+  }
+  & .sidebar {
+    grid-row: row1-start/rows-end;
+    grid-column: column-3-start/body-end;
+  }
+}
+
+section {
+  & h1 {
+    font-family: "Dancing Script", cursive;
+    border-bottom: 2px solid black;
+  }
+}
+
+div {
+}
+
+aside {
+}
+
+a:link {
+  color: plum;
+}
+a:hover,
+a:focus {
+  color: goldenrod;
 }
