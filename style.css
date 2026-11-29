@@ -1,119 +1,95 @@
-@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+/***************************************************
+* Description: Style1 
+* Author: Miguel Angel Ramirez
 
-.playwrite-au-sa-guides-regular {
+***************************************************/
+
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap");
+
+body {
+  border: 3px solid black;
+  background-color: white;
+  margin: 1em;
+  display: flex;
+  font-size: 16px;
+  & .playwrite-au-sa-guides-regular {
     font-family: "Playwrite AU SA Guides", cursive;
     font-weight: 400;
     font-style: normal;
-}   
-
-body {
-    border: 3px solid black;
-    background-color:white;
-    margin: 1em;
-    display: flex;
-    font-size: 16px;
-    
-
-
-    
-    
-    font
-
+  }
 }
-
-
-
-
-
-
 
 .page-wrapper {
-    
-
-
-
-
-    display: flex;
-    & .intro {
-        flex-basis: 33%;
-    }
-    & .main-supporting {
-        flex-basis: 33%;
-    }
-    & aside {
-        flex-basis: 33%;
-    }
-    
-    
-
-
+  display: flex;
+  & .intro {
+    flex-basis: 20%;
+  }
+  & .main-supporting {
+    flex-basis: 60%;
+  }
+  & aside {
+    flex-basis: 20%;
+  }
 }
 
-
-
-
- 
 section {
-    border: 1px solid black;  
-    background-color: red;
+  border: 2px solid black;
+  background-color: red;
 }
 #zen-intro {
-    
 }
- 
-
-
-
+h1 {
+  font-family: "Playwrite AU SA Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
 
 #zen-supporting {
-    border: 1px solid black;
-    padding: 4em 0em 0em 0em;
-    background-color: lightcoral;
-     
-    
-    display: flex;
-    
-    
-    & #zen-explanation {
-        flex-basis: 20%
-    }
-    & #zen-participation {
-        flex-basis: 20%;
-    }
-    & #zen-benefits {
-        flex-basis: 20%;
-    }
-    & #zen-requirements {
-        flex-basis: 20%;    
-    }
-    footer {
-        flex-basis: 20%;
-            
-    }
-    }
-} 
-
-
-
-
-aside {
-    border: 1px solid black;
-    padding: 4em 0em 0em 0em;
-    background-color: darkred;
-     
+  border: 2px solid black;
+  padding: 5em 0em 0em 0em;
+  background-color: lightcoral;
+  display: flex;
+  & #zen-explanation {
+    flex-basis: 22%;
+  }
+  & #zen-participation {
+    flex-basis: 22%;
+  }
+  & #zen-benefits {
+    flex-basis: 22%;
+  }
+  & #zen-requirements {
+    flex-basis: 22%;
+  }
+  footer {
+    flex-basis: 12%;
+  }
 }
 
+footer {
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  & a {
+    text-decoration: wavy underline;
+    font-weight: bold;
+  }
+  & a:link {
+    padding: 0em 0em 1em 0em;
+    color: white;
+  }
+}
 
-
-
-
-
-
+aside {
+  border: 2px solid black;
+  padding: 5em 0em 0em 0em;
+  background-color: darkred;
+}
 
 a:link {
-    color: darkblue;
+  color: darkblue;
 }
 
 a:visited {
-    color: darkred  
+  color: darkred;
 }
