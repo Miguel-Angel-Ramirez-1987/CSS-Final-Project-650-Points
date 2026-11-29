@@ -1,8 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap');
+
+.playwrite-au-sa-guides-regular {
+    font-family: "Playwrite AU SA Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}   
+
 body {
     border: 3px solid black;
     background-color:white;
     margin: 1em;
     display: flex;
+    font-size: 16px;
     
 
 
@@ -79,6 +88,8 @@ section {
     }
     footer {
         flex-basis: 20%;
+            
+    }
     }
 } 
 
