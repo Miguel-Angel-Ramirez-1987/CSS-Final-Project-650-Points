@@ -10,7 +10,7 @@ body {
   background-color: white;
   border: 5px solid black;
   margin: 1em;
-  padding: 1em;
+  padding: 1em; 
 }
 #css-zen-garden {
 }
@@ -42,13 +42,20 @@ section {
   & h1 {
     font-family: "Dancing Script", cursive;
     border-bottom: 2px solid black;
+    padding-bottom: 0.5em;
   }
 }
 
 div {
+  & .main-supporting { 
+    
+  }
+
 }
 
 aside {
+  padding-left: 1em;
+  padding-right: 1em;
 }
 
 a:link {
