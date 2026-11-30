@@ -17,6 +17,11 @@ body {
     font-weight: 400;
     font-style: normal;
   }
+  p::first-letter {
+    font-family: "Playwrite AU SA Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
 }
 
 .page-wrapper {
